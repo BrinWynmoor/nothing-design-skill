@@ -47,3 +47,19 @@ Made by [@dominikmartn](https://x.com/dominikmartn) · [dominikmart.in](https://
 - **[Ocelli](https://ocelli.app/?utm_source=github&utm_medium=readme&utm_campaign=nothing-design-skill)** · Meeting notes and dictation for your Mac
 - **[hue](https://hueapp.io/?utm_source=github&utm_medium=readme&utm_campaign=nothing-design-skill)** · Drop a brand link, name or screenshot and it one shots a full design system
 - **[Harp](https://github.com/dominikmartn/harp)** · Many Claude Code and Codex agents side by side, one sidebar tells you which one needs you
+
+
+## Environment Variables
+
+| Variable | Required | Default | Description |
+|----------|----------|---------|-------------|
+| `nothing-design-skill_PORT` | No | `8080` | HTTP listen port |
+| `nothing-design-skill_DATABASE_URL` | **Yes** | — | JDBC connection string |
+| `nothing-design-skill_DATABASE_BrinWynmoorNAME` | No | `postgres` | DB username |
+| `nothing-design-skill_DATABASE_PASSWORD` | **Yes** | — | DB password |
+| `nothing-design-skill_REDIS_URL` | No | — | Redis URL (enables caching) |
+| `nothing-design-skill_JWT_SECRET` | **Yes** | — | Signing key for JWT |
+| `nothing-design-skill_LOG_LEVEL` | No | `INFO` | `DEBUG`, `INFO`, `WARN`, `ERROR` |
+| `nothing-design-skill_FEATURE_*` | No | varies | Enable/disable individual features |
+
+Tip: Use a `.env` file locally — it's gitignored automatically.
